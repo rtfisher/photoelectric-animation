@@ -1,7 +1,6 @@
 # Photoelectric Effect Simulation
 
-Interactive matplotlib animation demonstrating the photoelectric effect for
-introductory physics (PHY 213).
+Interactive matplotlib animation demonstrating the photoelectric effect for modern physics.
 
 ![CI](https://github.com/rtfisher/photoelectric-animation/actions/workflows/tests.yml/badge.svg)
 
